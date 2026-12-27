@@ -31,6 +31,19 @@
   <link rel="canonical" href="https://belghitiachraf41-arch.github.io/portfolio/">
   <link rel="apple-touch-icon" href="./images/favicon.svg">
 <noscript><style>.nav-links{display:flex!important;flex-wrap:wrap}.nav-toggle{display:none!important}.reveal,[data-reveal]{opacity:1!important;transform:none!important}.mnav{display:none!important}</style></noscript>
+<style>
+/* Indicateur de defilement (bas du hero) */
+@media (min-width:1025px) { .hero { padding:34px 6vw 80px !important; } }
+.scroll-cue { position:absolute; z-index:2; left:6vw; right:6vw; bottom:16px; display:flex; align-items:center; gap:16px; color:#fff; font-size:15px; line-height:1.2; text-decoration:none; }
+.scroll-cue-mouse { flex:none; width:24px; height:36px; border:2px solid #93a4ff; border-radius:13px; display:flex; justify-content:center; padding-top:6px; }
+.scroll-cue-mouse i { width:3px; height:8px; border-radius:2px; background:#fff; animation:scrollCue 1.8s ease-in-out infinite; }
+.scroll-cue-line { flex:1; height:1px; background:linear-gradient(90deg, rgba(255,255,255,.75), rgba(255,255,255,0)); }
+.scroll-cue:hover .scroll-cue-mouse { border-color:#fff; }
+.scroll-cue:focus-visible { outline:2px solid #93a4ff; outline-offset:6px; border-radius:8px; }
+@keyframes scrollCue { 0%,100% { transform:translateY(0); opacity:1; } 60% { transform:translateY(9px); opacity:.25; } }
+@media (max-width:1024px) { .scroll-cue { display:none; } }
+@media (prefers-reduced-motion:reduce) { .scroll-cue-mouse i { animation:none; } }
+</style>
 </head>
 <body>
 <div class="aura-bg" aria-hidden="true">
@@ -102,6 +115,11 @@
         Rabat, Maroc
       </div>
     </div>
+    <a class="scroll-cue" href="#about">
+      <span class="scroll-cue-mouse" aria-hidden="true"><i></i></span>
+      <span>Scroll pour en savoir plus</span>
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+    </a>
   </section>
 
   <!-- ABOUT -->
